@@ -1,0 +1,15 @@
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\bin\Debug\net5.0\Task 9 Csharp.exe
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\bin\Debug\net5.0\Task 9 Csharp.deps.json
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\bin\Debug\net5.0\Task 9 Csharp.runtimeconfig.json
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\bin\Debug\net5.0\Task 9 Csharp.runtimeconfig.dev.json
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\bin\Debug\net5.0\Task 9 Csharp.dll
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\bin\Debug\net5.0\Task 9 Csharp.pdb
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\obj\Debug\net5.0\Task 9 Csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\obj\Debug\net5.0\Task 9 Csharp.AssemblyInfoInputs.cache
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\obj\Debug\net5.0\Task 9 Csharp.AssemblyInfo.cs
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\obj\Debug\net5.0\Task 9 Csharp.csproj.CoreCompileInputs.cache
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\obj\Debug\net5.0\Task 9 Csharp.dll
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\obj\Debug\net5.0\refint\Task 9 Csharp.dll
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\obj\Debug\net5.0\Task 9 Csharp.pdb
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\obj\Debug\net5.0\Task 9 Csharp.genruntimeconfig.cache
+C:\Users\mohamed\Desktop\Task 9 Csharp solution\Task 9 Csharp\obj\Debug\net5.0\ref\Task 9 Csharp.dll

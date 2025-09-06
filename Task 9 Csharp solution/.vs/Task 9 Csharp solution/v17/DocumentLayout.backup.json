@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|c:\\users\\mohamed\\desktop\\task 9 csharp solution\\task 9 csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|solutionrelative:task 9 csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|c:\\users\\mohamed\\desktop\\task 9 csharp solution\\task 9 csharp\\circlestruct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|solutionrelative:task 9 csharp\\circlestruct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|c:\\users\\mohamed\\desktop\\task 9 csharp solution\\task 9 csharp\\circleclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|solutionrelative:task 9 csharp\\circleclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|c:\\users\\mohamed\\desktop\\task 9 csharp solution\\task 9 csharp\\helper2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|solutionrelative:task 9 csharp\\helper2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|c:\\users\\mohamed\\desktop\\task 9 csharp solution\\task 9 csharp\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|solutionrelative:task 9 csharp\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|c:\\users\\mohamed\\desktop\\task 9 csharp solution\\task 9 csharp\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|solutionrelative:task 9 csharp\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|c:\\users\\mohamed\\desktop\\task 9 csharp solution\\task 9 csharp\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499206BB-D010-457C-90AC-B771E4167EE4}|Task 9 Csharp\\Task 9 Csharp.csproj|solutionrelative:task 9 csharp\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CircleClass.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\CircleClass.cs",
+              "RelativeDocumentMoniker": "Task 9 Csharp\\CircleClass.cs",
+              "ToolTip": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\CircleClass.cs",
+              "RelativeToolTip": "Task 9 Csharp\\CircleClass.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA5wBEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:20:21.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CircleStruct.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\CircleStruct.cs",
+              "RelativeDocumentMoniker": "Task 9 Csharp\\CircleStruct.cs",
+              "ToolTip": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\CircleStruct.cs",
+              "RelativeToolTip": "Task 9 Csharp\\CircleStruct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwCMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T13:16:01.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\Employee.cs",
+              "RelativeDocumentMoniker": "Task 9 Csharp\\Employee.cs",
+              "ToolTip": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\Employee.cs",
+              "RelativeToolTip": "Task 9 Csharp\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T12:44:43.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\Department.cs",
+              "RelativeDocumentMoniker": "Task 9 Csharp\\Department.cs",
+              "ToolTip": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\Department.cs",
+              "RelativeToolTip": "Task 9 Csharp\\Department.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T12:39:55.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\Rectangle.cs",
+              "RelativeDocumentMoniker": "Task 9 Csharp\\Rectangle.cs",
+              "ToolTip": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\Rectangle.cs",
+              "RelativeToolTip": "Task 9 Csharp\\Rectangle.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowBIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T01:08:26.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Helper2.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\Helper2.cs",
+              "RelativeDocumentMoniker": "Task 9 Csharp\\Helper2.cs",
+              "ToolTip": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\Helper2.cs",
+              "RelativeToolTip": "Task 9 Csharp\\Helper2.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T17:06:51.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\Program.cs",
+              "RelativeDocumentMoniker": "Task 9 Csharp\\Program.cs",
+              "ToolTip": "C:\\Users\\mohamed\\Desktop\\Task 9 Csharp solution\\Task 9 Csharp\\Program.cs*",
+              "RelativeToolTip": "Task 9 Csharp\\Program.cs*",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAIwGAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T00:06:29.843Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
